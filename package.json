@@ -1,0 +1,12 @@
+{
+  "name": "bluebill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bluebill: invoicing for Indian businesses. Node.js API, relational SQLite database, browser frontend. No npm dependencies.",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"server/test/*.test.js\""
+  }
+}
